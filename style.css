@@ -1,0 +1,83 @@
+/* Configuração global para rolagem suave e ajuste de âncoras */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px; 
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background-color: #f0f2f5;
+    color: #2c3e50;
+    line-height: 1.6;
+}
+
+/* Header fixo no topo */
+header {
+    background-color: #1a2a3a;
+    color: white;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+header h1 { margin: 0 0 10px 0; font-size: 1.5rem; }
+
+/* Menu horizontal */
+#menu-principal ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+}
+
+#menu-principal li { margin: 0 15px; }
+
+#menu-principal a {
+    color: #ecf0f1;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Efeito hover */
+#menu-principal a:hover { color: #3498db; }
+
+/* Estilo das seções de conteúdo */
+section {
+    max-width: 800px;
+    margin: 25px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.bloco-info { margin-bottom: 20px; }
+
+/* Estilo para o formulário de contato */
+form { display: flex; flex-direction: column; }
+
+input, textarea, button {
+    margin-bottom: 15px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+button {
+    background-color: #1a2a3a;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+}
+
+button:hover { background-color: #3498db; }
+
+footer { text-align: center; padding: 20px; color: #7f8c8d; }
